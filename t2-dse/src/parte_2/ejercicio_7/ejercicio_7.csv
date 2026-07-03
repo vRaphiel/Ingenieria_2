@@ -1,0 +1,5 @@
+Iteración,Input Concreto,Condición de Ruta,Especificación para Z3,Resultado Z3,Renombres
+1,n=0,not c1_0,iteracion1.smt,n=1,"c1_i= (i < n) para i en [0, \inf)"
+2,n=1,c1_0 and not c1_1,iteracion2.smt,n=2,"c1_i= (i < n) para i en [1, \inf)"
+3,n=2,c1_0 and c1_1 and not c1_2,iteracion3.smt,n=3,"c1_i= (i < n) para i en [2, \inf)"
+4,n=3,c1_0 and c1_1 and c1_2,END,END,(u(c1)<=2)

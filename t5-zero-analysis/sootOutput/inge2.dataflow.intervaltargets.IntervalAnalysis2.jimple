@@ -1,0 +1,44 @@
+public class inge2.dataflow.intervaltargets.IntervalAnalysis2 extends java.lang.Object
+{
+/*IntervalAnalysis2.java*/
+
+/*7*/
+    public void <init>()
+    {
+        inge2.dataflow.intervaltargets.IntervalAnalysis2 this;
+
+        this := @this: inge2.dataflow.intervaltargets.IntervalAnalysis2;
+
+        specialinvoke this.<java.lang.Object: void <init>()>();
+/*8*/
+
+        return;
+/*8*/
+    }
+
+/*9*/
+    public static int func()
+    {
+        byte x;
+        int z, w, v;
+        boolean y;
+
+        y = 0;
+/*10*/
+
+        x = 7;
+/*11*/
+
+        z = x + y;
+/*12*/
+
+        w = x - y;
+/*13*/
+
+        v = z + w;
+/*14*/
+
+        return 0;
+/*15*/
+    }
+}

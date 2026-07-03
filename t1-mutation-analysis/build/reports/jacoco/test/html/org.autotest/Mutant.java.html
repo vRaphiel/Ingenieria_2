@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns="http://www.w3.org/1999/xhtml" lang="es"><head><meta http-equiv="Content-Type" content="text/html;charset=UTF-8"/><link rel="stylesheet" href="../jacoco-resources/report.css" type="text/css"/><link rel="shortcut icon" href="../jacoco-resources/report.gif" type="image/gif"/><title>Mutant.java</title><link rel="stylesheet" href="../jacoco-resources/prettify.css" type="text/css"/><script type="text/javascript" src="../jacoco-resources/prettify.js"></script></head><body onload="window['PR_TAB_WIDTH']=4;prettyPrint()"><div class="breadcrumb" id="breadcrumb"><span class="info"><a href="../jacoco-sessions.html" class="el_session">Sessions</a></span><a href="../index.html" class="el_report">StackAr</a> &gt; <a href="index.source.html" class="el_package">org.autotest</a> &gt; <span class="el_source">Mutant.java</span></div><h1>Mutant.java</h1><pre class="source lang-java linenums">package org.autotest;
+
+import spoon.reflect.declaration.CtClass;
+
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.io.IOException;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.Random;
+
+/**
+ * Clase que representa un mutante generado.
+ */
+public class Mutant {
+
+    /**
+     * El nombre del paquete donde se guardan los mutantes.
+     */
+    public static final String MUTANTS_PACKAGE_NAME = &quot;org.autotest.mutants&quot;;
+
+    /**
+     * La instance de clase Spoon que representa al mutante.
+     */
+    private final CtClass mutatedSpoonClass;
+
+    /**
+     * Un identificador secuencial para ir poniendole nombres a las clases mutadas.
+     */
+<span class="nc" id="L31">    private static int sequenceId = 0;</span>
+
+    /**
+     * Una descripción del mutante generado.
+     */
+    private final String mutationDescription;
+
+    /**
+     * El nuevo nombre de la clase mutada.
+     */
+    private String mutantClassName;
+
+<span class="nc" id="L43">    public Mutant(CtClass mutatedSpoonClass, String mutationDescription) {</span>
+<span class="nc" id="L44">        this.mutatedSpoonClass = mutatedSpoonClass;</span>
+<span class="nc" id="L45">        this.mutationDescription = mutationDescription;</span>
+
+        // Creamos un nuevo nombre para la clase mutada, para diferenciarlo de la clase original (StackAr).
+<span class="nc" id="L48">        this.mutantClassName = mutatedSpoonClass.getSimpleName() + &quot;Mutated&quot; + sequenceId++;</span>
+<span class="nc" id="L49">    }</span>
+
+    /**
+     * Devuelve la descripción del mutante.
+     */
+    public String getMutationDescription() {
+<span class="nc" id="L55">        return mutationDescription;</span>
+    }
+
+    /**
+     * Borra todos los mutantes que se encuentren en la carpeta indicada.
+     */
+    public static void cleanMutantsInFolder(String folderPath) throws IOException {
+        // Agregamos &quot;org/autotest/mutants&quot; al path para que corresponda con el paquete de la clase.
+<span class="nc" id="L63">        Path destFolder = Paths.get(folderPath, MUTANTS_PACKAGE_NAME.split(&quot;\\.&quot;));</span>
+
+        // Borramos todos los archivos de la carpeta.
+<span class="nc bnc" id="L66" title="All 2 branches missed.">        if (destFolder.toFile().exists()) {</span>
+<span class="nc bnc" id="L67" title="All 2 branches missed.">            for (File file : destFolder.toFile().listFiles()) {</span>
+<span class="nc" id="L68">                file.delete();</span>
+            }
+        }
+<span class="nc" id="L71">    }</span>
+
+    /**
+     * Escribe el código del mutante a la carpeta indicada.
+     */
+    public void writeToFolder(String folderPath) throws IOException {
+        // Agregamos &quot;org/autotest/mutants&quot; al path para que corresponda con el paquete de la clase.
+<span class="nc" id="L78">        Path destFolder = Paths.get(folderPath, MUTANTS_PACKAGE_NAME.split(&quot;\\.&quot;));</span>
+
+        // Creamos la carpeta si no existe.
+<span class="nc bnc" id="L81" title="All 2 branches missed.">        if (!destFolder.toFile().exists()) {</span>
+<span class="nc" id="L82">            destFolder.toFile().mkdirs();</span>
+        }
+
+        // Armamos el nombre del archivo y la ruta para la clase mutada.
+<span class="nc" id="L86">        String mutantFileName = mutantClassName + &quot;.java&quot;;</span>
+<span class="nc" id="L87">        Path mutantFilePath = Paths.get(destFolder.toString(), mutantFileName);</span>
+
+        // Armamos el código de la clase y reemplazamos el nombre original (StackAr) por el nuevo (StackArMutatedNNNN).
+<span class="nc" id="L90">        String mutantCode = mutatedSpoonClass.toString();</span>
+<span class="nc" id="L91">        mutantCode = mutantCode.replace(mutatedSpoonClass.getSimpleName(), mutantClassName);</span>
+<span class="nc" id="L92">        mutantCode = mutantCode.replace(mutatedSpoonClass.getPackage().toString() + &quot;.&quot; + mutantClassName,</span>
+                MUTANTS_PACKAGE_NAME + &quot;.&quot; + mutantClassName);
+
+        // Agregamos package name al principio del código.
+<span class="nc" id="L96">        mutantCode = &quot;package &quot; + MUTANTS_PACKAGE_NAME + &quot;;\n\n&quot; + mutantCode;</span>
+
+        // Escribimos el archivo a disco.
+<span class="nc" id="L99">        BufferedWriter writer = new BufferedWriter(new FileWriter(mutantFilePath.toString()));</span>
+<span class="nc" id="L100">        writer.write(mutantCode);</span>
+<span class="nc" id="L101">        writer.close();</span>
+<span class="nc" id="L102">    }</span>
+
+    @Override
+    public String toString() {
+<span class="nc" id="L106">        return mutantClassName + &quot; - &quot; + mutationDescription;</span>
+    }
+}
+</pre><div class="footer"><span class="right">Created with <a href="http://www.jacoco.org/jacoco">JaCoCo</a> 0.8.7.202105040129</span></div></body></html>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dataflow.zeroanalysis.DivisionByZeroTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:54:21" hostname="RAPHY-NOTEBOOK" time="0.381">
+  <properties/>
+  <testcase name="testTarget1()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.078"/>
+  <testcase name="testTarget2()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.047"/>
+  <testcase name="testTarget3()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.056"/>
+  <testcase name="testTarget4()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.068"/>
+  <testcase name="testTarget5()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.045"/>
+  <testcase name="testTarget6()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.044"/>
+  <testcase name="testTarget7()" classname="dataflow.zeroanalysis.DivisionByZeroTest" time="0.038"/>
+  <system-out><![CDATA[SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+]]></system-out>
+  <system-err><![CDATA[[Thread-22] ERROR inge2.dataflow.Launcher - Found a possible division by zero in line 7
+[Thread-26] ERROR inge2.dataflow.Launcher - Found a possible division by zero in line 7
+[Thread-30] ERROR inge2.dataflow.Launcher - Found a possible division by zero in line 6
+[Thread-34] ERROR inge2.dataflow.Launcher - Found a possible division by zero in line 12
+[Thread-46] ERROR inge2.dataflow.Launcher - Found a possible division by zero in line 7
+]]></system-err>
+</testsuite>

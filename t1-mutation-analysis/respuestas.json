@@ -1,0 +1,49 @@
+{
+  "ejercicio-1": {
+    "total-mutantes": 72,
+    "mas-mutantes": {
+      "operador": ["TrueConditionalsMutator", "FalseConditionalsMutator"],
+      "cantidad": 10,
+      "justificacion": "En esta ejecución, dada la implementación del stack proporcionado por la cátedra, encontraremos más de estos mutantes debido a que se identifica más código con guardas que producen mayor cantidad de combinaciones posibles de mutaciones. En este caso, cambiar true por false, y viceversa."
+    },
+    "menos-mutantes": {
+      "operador": [
+        "NullReturnsMutator",
+        "ConditionalsBoundaryMutator",
+        "IncrementsMutator",
+        "EmptyReturnsMutator"
+      ],
+      "cantidad": 3,
+      "justificacion": "En esta ejecución, dada la implementación del stack proporcionado por la cátedra, encontraremos menos de estos mutantes debido a que se identifica menor código con instancias donde se puedan producir menor cantidad de combinaciones posibles de mutaciones. Entre ellas, las mencionadas."
+    }
+  },
+  "ejercicio-2": {
+    "cantidad-mutantes-vivos-muertos": {
+      "StackTests1": {
+        "vivos": 57,
+        "muertos": 18
+      },
+      "StackTests2": {
+        "vivos": 39,
+        "muertos": 36
+      }
+    },
+    "mutation-score": {
+      "StackTests1": 24,
+      "StackTests2": 48
+    }
+  },
+  "ejercicio-3": {
+    "mutation-score-StackTests3": 96,
+    "cantidad-mutantes-vivos-muertos": {
+      "vivos": 3,
+      "muertos": 69
+    },
+    "mutantes-vivos-y-equivalentes": "StackArMutated51 (FalseConditionalsMutator: Se reemplazó this == obj por false en la línea 72.)\n  Si los elementos fuesen exactamente iguales, devolverán false en los otros test dado que compartiran cantidad de elementos en orden y en read index.\n\nStackArMutated49 (FalseConditionalsMutator: Se reemplazó isEmpty() por false en la línea 45.)\n  Cuando se hace el top (dentro del pop) tenemos el check y ahí va a saltar la exception (equivalente a la esperada en el pop).\n\nStackArMutated27 (MathMutator: Se reemplazó * por / en la línea 65.)\n    Es equivalente debido a que reemplazamos una multiplicacion por 1 por una division por 1. Prime / 1 es equivalente a Prime * 1.",
+    "instruction-coverage-promedio": 61,
+    "peor-instruction-coverage": {
+      "coverage": 4,
+      "justificacion": "Es el mutante 34 que instancia el Stack usando el constructor que recibe una capacidad. Dicho constructor usa un if internamente para validar que la capacidad sea mayor a 0 y el mutante cambia esa condicion por un true, haciendo que ingrese en el condicional y ejecute la excepcion."
+    }
+  }
+}

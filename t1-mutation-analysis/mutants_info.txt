@@ -1,0 +1,73 @@
+Se generaron 72 mutantes:
+	StackArMutated0 - EmptyReturnsMutator: Se reemplazó readIndex + 1 por 0 en la línea 25.
+	StackArMutated1 - EmptyReturnsMutator: Se reemplazó result por 0 en la línea 67.
+	StackArMutated2 - EmptyReturnsMutator: Se reemplazó b.toString() por "" en la línea 99.
+	StackArMutated3 - FalseReturnsMutator: Se reemplazó size() == 0 por false en la línea 29.
+	StackArMutated4 - FalseReturnsMutator: Se reemplazó size() == elems.length por false en la línea 33.
+	StackArMutated5 - FalseReturnsMutator: Se reemplazó true por false en la línea 73.
+	StackArMutated6 - FalseReturnsMutator: Se reemplazó true por false en la línea 83.
+	StackArMutated7 - MinusOneConstantMutator: Se reemplazó 10 por -1 en la línea 7.
+	StackArMutated8 - MinusOneConstantMutator: Se reemplazó 0 por -1 en la línea 18.
+	StackArMutated9 - MinusOneConstantMutator: Se reemplazó 1 por -1 en la línea 25.
+	StackArMutated10 - MinusOneConstantMutator: Se reemplazó 0 por -1 en la línea 29.
+	StackArMutated11 - MinusOneConstantMutator: Se reemplazó 31 por -1 en la línea 63.
+	StackArMutated12 - MinusOneConstantMutator: Se reemplazó 1 por -1 en la línea 64.
+	StackArMutated13 - MinusOneConstantMutator: Se reemplazó 0 por -1 en la línea 90.
+	StackArMutated14 - MinusOneConstantMutator: Se reemplazó 0 por -1 en la línea 91.
+	StackArMutated15 - ZeroConstantMutator: Se reemplazó 10 por 0 en la línea 7.
+	StackArMutated16 - ZeroConstantMutator: Se reemplazó 1 por 0 en la línea 11.
+	StackArMutated17 - ZeroConstantMutator: Se reemplazó 1 por 0 en la línea 25.
+	StackArMutated18 - ZeroConstantMutator: Se reemplazó 31 por 0 en la línea 63.
+	StackArMutated19 - ZeroConstantMutator: Se reemplazó 1 por 0 en la línea 64.
+	StackArMutated20 - TrueReturnsMutator: Se reemplazó size() == 0 por true en la línea 29.
+	StackArMutated21 - TrueReturnsMutator: Se reemplazó size() == elems.length por true en la línea 33.
+	StackArMutated22 - TrueReturnsMutator: Se reemplazó false por true en la línea 75.
+	StackArMutated23 - TrueReturnsMutator: Se reemplazó false por true en la línea 77.
+	StackArMutated24 - TrueReturnsMutator: Se reemplazó false por true en la línea 80.
+	StackArMutated25 - TrueReturnsMutator: Se reemplazó false por true en la línea 82.
+	StackArMutated26 - MathMutator: Se reemplazó + por - en la línea 25.
+	StackArMutated27 - MathMutator: Se reemplazó + por - en la línea 65.
+	StackArMutated28 - MathMutator: Se reemplazó * por / en la línea 65.
+	StackArMutated29 - MathMutator: Se reemplazó + por - en la línea 66.
+	StackArMutated30 - MathMutator: Se reemplazó * por / en la línea 66.
+	StackArMutated31 - IncrementsMutator: Se reemplazó ++ por -- en la línea 40.
+	StackArMutated32 - IncrementsMutator: Se reemplazó -- por ++ en la línea 49.
+	StackArMutated33 - IncrementsMutator: Se reemplazó ++ por -- en la línea 90.
+	StackArMutated34 - TrueConditionalsMutator: Se reemplazó capacity < 0 por true en la línea 18.
+	StackArMutated35 - TrueConditionalsMutator: Se reemplazó isFull() por true en la línea 37.
+	StackArMutated36 - TrueConditionalsMutator: Se reemplazó isEmpty() por true en la línea 45.
+	StackArMutated37 - TrueConditionalsMutator: Se reemplazó isEmpty() por true en la línea 54.
+	StackArMutated38 - TrueConditionalsMutator: Se reemplazó this == obj por true en la línea 72.
+	StackArMutated39 - TrueConditionalsMutator: Se reemplazó obj == null por true en la línea 74.
+	StackArMutated40 - TrueConditionalsMutator: Se reemplazó getClass() != obj.getClass() por true en la línea 76.
+	StackArMutated41 - TrueConditionalsMutator: Se reemplazó !java.util.Arrays.equals(elems, other.elems) por true en la línea 79.
+	StackArMutated42 - TrueConditionalsMutator: Se reemplazó readIndex != other.readIndex por true en la línea 81.
+	StackArMutated43 - TrueConditionalsMutator: Se reemplazó i > 0 por true en la línea 91.
+	StackArMutated44 - OneConstantMutator: Se reemplazó 10 por 1 en la línea 7.
+	StackArMutated45 - OneConstantMutator: Se reemplazó 0 por 1 en la línea 18.
+	StackArMutated46 - OneConstantMutator: Se reemplazó 0 por 1 en la línea 29.
+	StackArMutated47 - OneConstantMutator: Se reemplazó 31 por 1 en la línea 63.
+	StackArMutated48 - OneConstantMutator: Se reemplazó 0 por 1 en la línea 90.
+	StackArMutated49 - OneConstantMutator: Se reemplazó 0 por 1 en la línea 91.
+	StackArMutated50 - FalseConditionalsMutator: Se reemplazó capacity < 0 por false en la línea 18.
+	StackArMutated51 - FalseConditionalsMutator: Se reemplazó isFull() por false en la línea 37.
+	StackArMutated52 - FalseConditionalsMutator: Se reemplazó isEmpty() por false en la línea 45.
+	StackArMutated53 - FalseConditionalsMutator: Se reemplazó isEmpty() por false en la línea 54.
+	StackArMutated54 - FalseConditionalsMutator: Se reemplazó this == obj por false en la línea 72.
+	StackArMutated55 - FalseConditionalsMutator: Se reemplazó obj == null por false en la línea 74.
+	StackArMutated56 - FalseConditionalsMutator: Se reemplazó getClass() != obj.getClass() por false en la línea 76.
+	StackArMutated57 - FalseConditionalsMutator: Se reemplazó !java.util.Arrays.equals(elems, other.elems) por false en la línea 79.
+	StackArMutated58 - FalseConditionalsMutator: Se reemplazó readIndex != other.readIndex por false en la línea 81.
+	StackArMutated59 - FalseConditionalsMutator: Se reemplazó i > 0 por false en la línea 91.
+	StackArMutated60 - ConditionalsBoundaryMutator: Se reemplazó < por <= en la línea 18.
+	StackArMutated61 - ConditionalsBoundaryMutator: Se reemplazó <= por < en la línea 90.
+	StackArMutated62 - ConditionalsBoundaryMutator: Se reemplazó > por >= en la línea 91.
+	StackArMutated63 - NegateConditionsMutator: Se reemplazó < por >= en la línea 18.
+	StackArMutated64 - NegateConditionsMutator: Se reemplazó == por != en la línea 29.
+	StackArMutated65 - NegateConditionsMutator: Se reemplazó == por != en la línea 33.
+	StackArMutated66 - NegateConditionsMutator: Se reemplazó == por != en la línea 72.
+	StackArMutated67 - NegateConditionsMutator: Se reemplazó == por != en la línea 74.
+	StackArMutated68 - NegateConditionsMutator: Se reemplazó != por == en la línea 76.
+	StackArMutated69 - NegateConditionsMutator: Se reemplazó != por == en la línea 81.
+	StackArMutated70 - NegateConditionsMutator: Se reemplazó <= por > en la línea 90.
+	StackArMutated71 - NegateConditionsMutator: Se reemplazó > por <= en la línea 91.

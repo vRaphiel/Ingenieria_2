@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dataflow.intervalanalysis.IntervalFinderTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:54:20" hostname="RAPHY-NOTEBOOK" time="0.014">
+  <properties/>
+  <testcase name="findsTheCorrectEnclosingIntervalIfIntervalIsInBreaks()" classname="dataflow.intervalanalysis.IntervalFinderTest" time="0.012"/>
+  <testcase name="findsTheCorrectEnclosingIntervalWithNegativesIfIntervalIsInBreaks()" classname="dataflow.intervalanalysis.IntervalFinderTest" time="0.0"/>
+  <testcase name="findsTheCorrectEnclosingIntervalIfIntervalIsInDefinedBreaks()" classname="dataflow.intervalanalysis.IntervalFinderTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

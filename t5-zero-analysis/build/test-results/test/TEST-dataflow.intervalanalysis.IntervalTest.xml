@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="dataflow.intervalanalysis.IntervalTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-11-04T21:54:20" hostname="RAPHY-NOTEBOOK" time="0.51">
+  <properties/>
+  <testcase name="testWideningAssignInfinityIfOutOfProgramConstants()" classname="dataflow.intervalanalysis.IntervalTest" time="0.308"/>
+  <testcase name="testAdditionsAndSubtractionAreProperlyAssigned()" classname="dataflow.intervalanalysis.IntervalTest" time="0.049"/>
+  <testcase name="testNarrowingAdjustVariablesProperly()" classname="dataflow.intervalanalysis.IntervalTest" time="0.082"/>
+  <testcase name="testSingletonsAndTopAreProperlyAssigned()" classname="dataflow.intervalanalysis.IntervalTest" time="0.069"/>
+  <system-out><![CDATA[SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:20 ART 2025
+IN for unit 9: y = 0 is {}
+OUT for unit 9: y = 0 is {y → [0,0]}
+IN for unit 10: x = 7 is {y → [0,0]}
+OUT for unit 10: x = 7 is {x → [7,7], y → [0,0]}
+IN for unit 11: k = 3 is {x → [7,7], y → [0,0]}
+OUT for unit 11: k = 3 is {x → [7,7], y → [0,0], k → [3,3]}
+IN for unit 12: x = x + 1 is {x → [7,7], y → [0,0], k → [3,3]}
+OUT for unit 12: x = x + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 19: return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 19: return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 14: x = 7 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 14: x = 7 is {x → [7,7], y → [0,0], k → [3,3]}
+IN for unit 15: x = x + 1 is {x → [7,7], y → [0,0], k → [3,3]}
+OUT for unit 15: x = x + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 16: y = y + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [3,3]}
+IN for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [3,3]}
+OUT for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 17: goto [?= (branch)] is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 17: goto [?= (branch)] is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 19: return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 19: return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 14: x = 7 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 14: x = 7 is {x → [7,7], y → [0,∞], k → [-∞,3]}
+IN for unit 15: x = x + 1 is {x → [7,7], y → [0,∞], k → [-∞,3]}
+OUT for unit 15: x = x + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+Soot finished on Tue Nov 04 18:54:20 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:20 ART 2025
+IN for unit 10: y = 0 is {}
+OUT for unit 10: y = 0 is {y → [0,0]}
+IN for unit 11: x = 7 is {y → [0,0]}
+OUT for unit 11: x = 7 is {x → [7,7], y → [0,0]}
+IN for unit 12: z = x + y is {x → [7,7], y → [0,0]}
+OUT for unit 12: z = x + y is {x → [7,7], y → [0,0], z → [7,7]}
+IN for unit 13: w = x - y is {x → [7,7], y → [0,0], z → [7,7]}
+OUT for unit 13: w = x - y is {x → [7,7], y → [0,0], z → [7,7], w → [7,7]}
+IN for unit 14: v = z + w is {x → [7,7], y → [0,0], z → [7,7], w → [7,7]}
+OUT for unit 14: v = z + w is {x → [7,7], y → [0,0], z → [7,7], v → [14,14], w → [7,7]}
+IN for unit 15: return 0 is {x → [7,7], y → [0,0], z → [7,7], v → [14,14], w → [7,7]}
+OUT for unit 15: return 0 is {x → [7,7], y → [0,0], z → [7,7], v → [14,14], w → [7,7]}
+Soot finished on Tue Nov 04 18:54:20 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:20 ART 2025
+IN for unit 9: y = 0 is {}
+OUT for unit 9: y = 0 is {y → [0,0]}
+IN for unit 10: x = 7 is {y → [0,0]}
+OUT for unit 10: x = 7 is {x → [7,7], y → [0,0]}
+IN for unit 11: k = 3 is {x → [7,7], y → [0,0]}
+OUT for unit 11: k = 3 is {x → [7,7], y → [0,0], k → [3,3]}
+IN for unit 12: x = x + 1 is {x → [7,7], y → [0,0], k → [3,3]}
+OUT for unit 12: x = x + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 19: return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 19: return 0 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 14: x = 7 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 14: x = 7 is {x → [7,7], y → [0,0], k → [3,3]}
+IN for unit 15: x = x + 1 is {x → [7,7], y → [0,0], k → [3,3]}
+OUT for unit 15: x = x + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+IN for unit 16: y = y + 1 is {x → [7,∞], y → [0,0], k → [3,3]}
+OUT for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [3,3]}
+IN for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [3,3]}
+OUT for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 17: goto [?= (branch)] is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 17: goto [?= (branch)] is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 13: if k <= 0 goto return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 19: return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 19: return 0 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 14: x = 7 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 14: x = 7 is {x → [7,7], y → [0,∞], k → [-∞,3]}
+IN for unit 15: x = x + 1 is {x → [7,7], y → [0,∞], k → [-∞,3]}
+OUT for unit 15: x = x + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 16: y = y + 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+IN for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+OUT for unit 17: k = k - 1 is {x → [7,∞], y → [0,∞], k → [-∞,3]}
+Narrowing analysis converged after 4 iterations
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+SCP: C:\Proyectos\Facultad\Inge2\t5-zero-analysis\build\libs\Dataflow-1.0-SNAPSHOT.jar;C:\Program Files\Java\jdk1.8.0_202\jre\lib\rt.jar
+Soot started on Tue Nov 04 18:54:21 ART 2025
+IN for unit -1: m := @parameter0: int is {}
+OUT for unit -1: m := @parameter0: int is {m → [-∞,∞]}
+IN for unit -1: n := @parameter1: int is {m → [-∞,∞]}
+OUT for unit -1: n := @parameter1: int is {m → [-∞,∞], n → [-∞,∞]}
+IN for unit 9: x = 5 is {m → [-∞,∞], n → [-∞,∞]}
+OUT for unit 9: x = 5 is {x → [5,5], m → [-∞,∞], n → [-∞,∞]}
+IN for unit 10: return x is {x → [5,5], m → [-∞,∞], n → [-∞,∞]}
+OUT for unit 10: return x is {x → [5,5], m → [-∞,∞], n → [-∞,∞]}
+Soot finished on Tue Nov 04 18:54:21 ART 2025
+Soot has run for 0 min. 0 sec.
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
